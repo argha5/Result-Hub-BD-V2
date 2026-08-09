@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "last_updated": "2026-08-09",
+  "education_board": {
+    "base_url": "https://www.educationboardresults.gov.bd/v2",
+    "captcha_endpoint": "/captcha",
+    "getres_endpoint": "/getres",
+    "challenge_verify_endpoint": "/_challenge-verify",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+    "referer": "https://www.educationboardresults.gov.bd/v2/home",
+    "origin": "https://www.educationboardresults.gov.bd"
+  },
+  "eboard": {
+    "base_url": "https://eboardresults.com/v2",
+    "captcha_endpoint": "/captcha",
+    "getres_endpoint": "/getres",
+    "challenge_verify_endpoint": "/_challenge-verify",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+    "referer": "https://eboardresults.com/v2/home",
+    "origin": "https://eboardresults.com"
+  }
+}
